@@ -1,8 +1,10 @@
 **Lenguaje:** C#
 
 **Plataforma:** .netCore 
+Usando una arquitectura en capas desacoplada con al menos 3 capas Datos Servicios y presentacion
 
 **Base de daatos:** mysql
+Usando Tablas y Vistas para consumir los datos de la base de datos y procedimientos para abstaer la logica de datos
 
 # Diagramas
 ![](https://github.com/jesusArangor/EvaluaDocentesIngrid/raw/main/Documentacion/Images/diagrama%20despliegue.jpeg)
