@@ -6,7 +6,7 @@ Usando una arquitectura en capas desacoplada con al menos 3 capas (Datos, Servic
 **Base de daatos:** mysql
 Usando Tablas y Vistas para consumir los datos de la base de datos y procedimientos para abstaer la logica de datos
 
-#contratos
+# Contratos
 
 # Diagramas
 ![](https://github.com/jesusArangor/EvaluaDocentesIngrid/raw/main/Documentacion/Images/diagrama%20despliegue.jpeg)
