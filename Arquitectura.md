@@ -3,3 +3,5 @@
 **Plataforma:** .netCore 
 
 **Base de daatos:** mysql
+
+#Diagramas
