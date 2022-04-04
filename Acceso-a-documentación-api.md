@@ -6,3 +6,5 @@
 6. Ingresar los parámetros si los tiene
 7. Pulsar "Execute"
 8. Verificar el estado de la respuesta
+
+![](https://github.com/jesusArangor/EvaluaDocentesIngrid/raw/main/Documentacion/Images/respuesta.png)
