@@ -7,4 +7,4 @@
 7. Pulsar "Execute"
 8. Verificar el estado de la respuesta
 
-![](https://github.com/jesusArangor/EvaluaDocentesIngrid/raw/main/Documentacion/Images/respuesta.png)
+![](https://github.com/jesusArangor/EvaluaDocentesIngrid/raw/main/Documentacion/Images/respuesta.PNG)
